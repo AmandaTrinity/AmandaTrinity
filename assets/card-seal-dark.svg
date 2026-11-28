@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="260" viewBox="0 0 620 260" role="img" aria-label="Liga de Eng. de Software: Reestruturação dos eixos e uma frente de IA transversal.">
+<style>.s{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif} .m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}</style>
+<defs><radialGradient id="g" cx="100%" cy="0%" r="80%"><stop offset="0%" stop-color="#7c3aed" stop-opacity=".35"/><stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+<clipPath id="r"><rect x="1" y="1" width="618" height="258" rx="18"/></clipPath></defs>
+<g clip-path="url(#r)"><rect width="620" height="260" fill="#161022"/><rect width="620" height="260" fill="url(#g)"/></g>
+<rect x="1" y="1" width="618" height="258" rx="18" fill="none" stroke="#2e2244" stroke-width="2"/>
+<text x="36" y="56" class="m" font-size="13" letter-spacing="1.5" fill="#b57bff">SEAL · VICE-PRESIDENTE</text>
+<rect x="470" y="36" width="114" height="26" rx="13" fill="#7c3aed"/><text x="527.0" y="54" text-anchor="middle" class="m" font-size="12" font-weight="700" fill="#ffffff">COMUNIDADE</text>
+<text x="36" y="100" class="s" font-size="27" font-weight="800" fill="#f4effc">Liga de Eng. de Software</text>
+<text x="36" y="140" class="s" font-size="17" fill="#a99cc4">Reestruturação dos eixos e uma frente de IA</text><text x="36" y="166" class="s" font-size="17" fill="#a99cc4">transversal.</text><rect x="36" y="196" width="108" height="30" rx="15" fill="#b57bff" fill-opacity=".14" stroke="#b57bff" stroke-opacity=".35"/><text x="90.0" y="216" text-anchor="middle" class="m" font-size="14" fill="#e0c3ff">Liderança</text><rect x="154" y="196" width="118" height="30" rx="15" fill="#b57bff" fill-opacity=".14" stroke="#b57bff" stroke-opacity=".35"/><text x="213.0" y="216" text-anchor="middle" class="m" font-size="14" fill="#e0c3ff">Comunidade</text><rect x="282" y="196" width="44" height="30" rx="15" fill="#b57bff" fill-opacity=".14" stroke="#b57bff" stroke-opacity=".35"/><text x="304.0" y="216" text-anchor="middle" class="m" font-size="14" fill="#e0c3ff">IA</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Amanda Trinity. Engenharia de Software para IA, e IA para Engenharia de Software.">
+<style>
+ .s{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif} .m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+ .p{animation:p 3.2s ease-in-out infinite} @keyframes p{0%,100%{opacity:.55}50%{opacity:1}}
+ .f{animation:f 1s ease-out both} @keyframes f{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+ @media (prefers-reduced-motion: reduce){.p,.f{animation:none}}
+</style>
+<defs>
+ <radialGradient id="g1" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#a855f7" stop-opacity=".45"/><stop offset="100%" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
+ <radialGradient id="g2" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#7c3aed" stop-opacity=".35"/><stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+ <linearGradient id="tx" x1="0" x2="1"><stop offset="0%" stop-color="#5b21b6"/><stop offset="100%" stop-color="#7c3aed"/></linearGradient>
+ <clipPath id="r"><rect x="1" y="1" width="1278" height="318" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#r)">
+<rect width="1280" height="320" fill="#fbf8ff"/>
+<circle cx="1050" cy="150" r="260" fill="url(#g1)"/>
+<circle cx="80" cy="330" r="220" fill="url(#g2)"/>
+<line x1="900" y1="70" x2="1000" y2="40" stroke="#7c3aed" stroke-opacity=".35" stroke-width="1.5"/><line x1="1000" y1="40" x2="1100" y2="85" stroke="#7c3aed" stroke-opacity=".35" stroke-width="1.5"/><line x1="900" y1="70" x2="960" y2="150" stroke="#7c3aed" stroke-opacity=".35" stroke-width="1.5"/><line x1="1000" y1="40" x2="960" y2="150" stroke="#7c3aed" stroke-opacity=".35" stroke-width="1.5"/><line x1="960" y1="150" x2="1070" y2="175" stroke="#7c3aed" stroke-opacity=".35" stroke-width="1.5"/><line x1="1100" y1="85" x2="1070" y2="175" stroke="#7c3aed" stroke-opacity=".35" stroke-width="1.5"/><line x1="1100" y1="85" x2="1170" y2="140" stroke="#7c3aed" stroke-opacity=".35" stroke-width="1.5"/><line x1="1070" y1="175" x2="1170" y2="140" stroke="#7c3aed" stroke-opacity=".35" stroke-width="1.5"/><line x1="960" y1="150" x2="1010" y2="250" stroke="#7c3aed" stroke-opacity=".35" stroke-width="1.5"/><line x1="1070" y1="175" x2="1010" y2="250" stroke="#7c3aed" stroke-opacity=".35" stroke-width="1.5"/><line x1="1070" y1="175" x2="1130" y2="260" stroke="#7c3aed" stroke-opacity=".35" stroke-width="1.5"/><line x1="1170" y1="140" x2="1200" y2="215" stroke="#7c3aed" stroke-opacity=".35" stroke-width="1.5"/><line x1="1130" y1="260" x2="1200" y2="215" stroke="#7c3aed" stroke-opacity=".35" stroke-width="1.5"/><line x1="1010" y1="250" x2="1130" y2="260" stroke="#7c3aed" stroke-opacity=".35" stroke-width="1.5"/><line x1="900" y1="230" x2="960" y2="150" stroke="#7c3aed" stroke-opacity=".35" stroke-width="1.5"/><line x1="900" y1="230" x2="1010" y2="250" stroke="#7c3aed" stroke-opacity=".35" stroke-width="1.5"/><circle cx="900" cy="70" r="9" fill="#a855f7" class="p" style="animation-delay:0.00s"/><circle cx="1000" cy="40" r="6" fill="#7c3aed" class="p" style="animation-delay:0.35s"/><circle cx="1100" cy="85" r="6" fill="#a855f7" class="p" style="animation-delay:0.70s"/><circle cx="960" cy="150" r="9" fill="#7c3aed" class="p" style="animation-delay:1.05s"/><circle cx="1070" cy="175" r="6" fill="#a855f7" class="p" style="animation-delay:1.40s"/><circle cx="1170" cy="140" r="6" fill="#7c3aed" class="p" style="animation-delay:1.75s"/><circle cx="1010" cy="250" r="9" fill="#a855f7" class="p" style="animation-delay:2.10s"/><circle cx="1130" cy="260" r="6" fill="#7c3aed" class="p" style="animation-delay:2.45s"/><circle cx="1200" cy="215" r="6" fill="#a855f7" class="p" style="animation-delay:2.80s"/><circle cx="900" cy="230" r="9" fill="#7c3aed" class="p" style="animation-delay:3.15s"/>
+</g>
+<rect x="1" y="1" width="1278" height="318" rx="22" fill="none" stroke="#e2d6f7" stroke-width="2"/>
+<g class="f">
+<text x="64" y="92" class="m" font-size="17" fill="#7c3aed" letter-spacing="2">CIn · UFPE · RECIFE</text>
+<text x="62" y="168" class="s" font-size="64" font-weight="800" fill="url(#tx)">Amanda Trinity</text>
+<text x="64" y="218" class="s" font-size="26" font-weight="500" fill="#1c1230">Engenharia de Software <tspan fill="#7c3aed" font-weight="700">⇄</tspan> Inteligência Artificial</text>
+<text x="64" y="260" class="s" font-size="18" fill="#6b5b88">Software que usa IA de forma confiável, e IA que ajuda a fazer software melhor.</text>
+</g>
+</svg>

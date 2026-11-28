@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="378" viewBox="0 0 1280 378" role="img" aria-label="Terminal: quem sou, meu foco e no que estou trabalhando agora">
+<style>
+ .m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:17px;white-space:pre}
+ .t{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:13px;fill:#a99cc4}
+ .a{opacity:0;animation:a .35s ease-out forwards} @keyframes a{to{opacity:1}}
+ .cur{animation:c 1.1s steps(1) infinite} @keyframes c{50%{opacity:0}}
+ @media (prefers-reduced-motion: reduce){.a{animation:none;opacity:1}}
+</style>
+<rect x="1" y="1" width="1278" height="376" rx="18" fill="#161022" stroke="#2e2244" stroke-width="2"/>
+<path d="M1 19 a18 18 0 0 1 18 -18 H1261 a18 18 0 0 1 18 18 V46 H1 Z" fill="#1e1530"/>
+<line x1="1" y1="46" x2="1279" y2="46" stroke="#2e2244" stroke-width="1.5"/>
+<circle cx="28" cy="24" r="6.5" fill="#ff5f57"/><circle cx="50" cy="24" r="6.5" fill="#febc2e"/><circle cx="72" cy="24" r="6.5" fill="#28c840"/>
+<text x="640" y="29" text-anchor="middle" class="t">trinity@cin — zsh</text>
+<g class="a" style="animation-delay:0.40s"><text x="48" y="100" class="m" fill="#c084fc">❯</text><text x="76" y="100" class="m" fill="#f4effc">whoami</text></g><text x="48" y="134" class="m a" style="animation-delay:1.10s"><tspan fill="#f4effc">Amanda Trinity</tspan><tspan fill="#a99cc4"> · Ciência da Computação, CIn-UFPE · Recife</tspan></text><g class="a" style="animation-delay:1.55s"><text x="48" y="168" class="m" fill="#c084fc">❯</text><text x="76" y="168" class="m" fill="#f4effc">cat foco.txt</text></g><text x="48" y="202" class="m a" style="animation-delay:2.25s"><tspan fill="#b57bff">SE4AI</tspan><tspan fill="#a99cc4">  sistemas com LLMs que sejam testáveis, seguros e revisáveis</tspan></text><text x="48" y="236" class="m a" style="animation-delay:2.70s"><tspan fill="#b57bff">AI4SE</tspan><tspan fill="#a99cc4">  IA para entender e melhorar como software é feito</tspan></text><g class="a" style="animation-delay:3.15s"><text x="48" y="270" class="m" fill="#c084fc">❯</text><text x="76" y="270" class="m" fill="#f4effc">ls ~/agora</text></g><text x="48" y="304" class="m a" style="animation-delay:3.85s"><tspan fill="#e0c3ff">ic-merge-conflicts/    seal-vice-presidencia/    monitoria-bd/</tspan></text><g class="a" style="animation-delay:4.30s"><text x="48" y="338" class="m" fill="#c084fc">❯</text><rect x="76" y="321" width="10" height="21" fill="#b57bff" class="cur"/></g>
+</svg>

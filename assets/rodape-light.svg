@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="110" viewBox="0 0 1280 110" role="img" aria-label="primeiro a arquitetura, depois o modelo.">
+<defs><linearGradient id="l" x1="0" x2="1"><stop offset="0%" stop-color="#7c3aed" stop-opacity="0"/><stop offset="50%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/></linearGradient></defs>
+<rect x="240" y="30" width="800" height="2" fill="url(#l)"/>
+<text x="640" y="78" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" fill="#6b5b88">primeiro a arquitetura, depois o modelo<tspan fill="#7c3aed"> ✦</tspan></text>
+</svg>
